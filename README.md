@@ -132,7 +132,7 @@ console.log([..."🇬🇧"].slice(0, 1).join(''));
 // "🇬"
 ```
 
-### 8. padEnd / padStart + unsafe slicing
+### 7. padEnd / padStart + unsafe slicing
 **Problem:** If you slice first, you can cut an emoji in half and then pad garbage:
 
 ```js
